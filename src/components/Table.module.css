@@ -1,0 +1,13 @@
+.tab{
+    border-spacing: 0;
+}
+.tab tr td,th{
+    padding:10px 30px;
+}
+.container{
+    margin-top: 30px;
+    display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
